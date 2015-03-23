@@ -12,4 +12,4 @@ Cassatta is rapid application development framework built for CRUD-intensive bus
     		plugins:pluginsService
     	};
 
-[TestPage](TestPage)
+[Test Page](This-is-a-Test-Page)
